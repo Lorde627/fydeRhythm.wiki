@@ -1,1 +1,2 @@
-Welcome to the fydeRhythm wiki!
+This project is the source code of the second generation of Zhenwenyun Input Method. This project is the source code of the second generation of ZenWenYun Input Method. The second generation of ZenWenYun Input Method uses a brand new scheme, which puts all the contents of the input method (including the RIME engine) into a plug-in, instead of running a separate server on the system as in the first generation. the RIME engine is compiled with the emscripten toolchain into WebAssembly, which makes it possible to run it in the plug-in. The new version also optimizes the storage of content and the startup process for faster startup and smoother use.
+For more information, please visit the catalog on the right.
